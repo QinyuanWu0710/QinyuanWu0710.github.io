@@ -115,7 +115,7 @@ My broader goal is to connect a systematic understanding of agent behavior with 
         <li class="qwa-fa"><a href="#wu2027deference">When do LMs defer to tool outputs?</a> <span class="qwa-v"><a href="https://iaseai.org/iaseai27">IASEAI 2027</a> (non-archival). Under review at another conference.</span></li>
         <li><a href="https://arxiv.org/abs/2602.15456" target="_blank" rel="noopener">Who do agents trust? (sources)</a> <span class="qwa-v">ICLR&rsquo;26</span></li>
          <li><a href="https://arxiv.org/abs/2510.11560" target="_blank" rel="noopener">Web search in the GenAI age</a> <span class="qwa-v">ACL&rsquo;26</span></li>
-        <li><a href="https://arxiv.org/abs/2609.19244" title="Characterizing Web Search by Conversational LLM Agents: From Search Decisions and Strategies to Results and Responses" target="_blank" rel="noopener">Web search by conversational LLM agents</a> <span class="qwa-v">IASEAI &rsquo;27 (oral &amp; poster recommended)</span></li>
+        <li><a href="https://arxiv.org/abs/2609.19244" title="Characterizing Web Search by Conversational LLM Agents: From Search Decisions and Strategies to Results and Responses" target="_blank" rel="noopener">Web search by conversational LLM agents</a> <span class="qwa-v">IASEAI &rsquo;27</span></li>
       </ul>
     </section>
   </div>
