@@ -1,12 +1,111 @@
-"Qinyuan Wu":
-  - firstname: ["Qinyuan"]
-  - lastname: ["Wu"]
-    url: https://qinyuanwu0710.github.io/
-"Soumi Das":
+amani:
+  - firstname: ["Mahsa"]
+    url: https://mahsaama.github.io/
+bindschaedler:
+  - firstname: ["Laurent"]
+    url: https://binds.ch/
+das:
   - firstname: ["Soumi"]
-  - lastname: ["Das"]
     url: https://soumidas.github.io/
-"Camila Kolling":
+dash:
+  - firstname: ["Abhisek"]
+    url: https://mpi-sws.de/people/adash/
+deng:
+  - firstname: ["Yong"]
+    url: https://dblp.org/pid/66/3604-1.html
+fraihi:
+  - firstname: ["Asmaa El"]
+    url: https://aelfraihi.github.io/
+garg:
+  - firstname: ["Deepak"]
+    url: https://people.mpi-sws.org/~dg/
+ghosh:
+  - firstname: ["Bishwamittra"]
+    url: https://bishwamittra.github.io/
+gummadi:
+  - firstname: ["Krishna P.", "Krishna P"]
+    url: https://people.mpi-sws.org/~gummadi/
+gupta:
+  - firstname: ["Manish"]
+    url: https://sites.google.com/view/manishg/
+hasson:
+  - firstname: ["Uri"]
+    url: https://hassonlab.princeton.edu/members/uri-hasson/
+holz:
+  - firstname: ["Thorsten"]
+    url: https://cispa.de/holz-faculty
+huth:
+  - firstname: ["Alexander"]
+    url: https://alexhuth.github.io/
+jang:
+  - firstname: ["Yunah"]
+    url: https://aclanthology.org/people/yunah-jang/
+karnam:
+  - firstname: ["Sai Keerthana"]
+    url: https://www.mpi-sws.org/people/skarnam/
+khan:
+  - firstname: ["Mohammad Aflah"]
+    url: https://aflah02.github.io/
+kirsten:
+  - firstname: ["Elisabeth"]
+    url: https://informatik.rub.de/en/aisoc/people/
+kolling:
   - firstname: ["Camila"]
-  - lastname: ["Kolling"]
     url: https://camilakolling.github.io/
+lee:
+  - firstname: ["Seungeon"]
+    url: https://www.mpi-sws.mpg.de/people/selee/
+michelmann:
+  - firstname: ["Sebastian"]
+    url: https://idemlab.github.io/members/sebastian-michelmann.html
+mu:
+  - firstname: ["Jianing"]
+    url: https://mujn1461.github.io/jianingmu/
+nag:
+  - firstname: ["Arijit"]
+    url: https://mpi-sws.de/people/anag/
+nanda:
+  - firstname: ["Vedant"]
+    url: https://nvedant07.github.io/
+norman:
+  - firstname: ["Kenneth A."]
+    url: https://pni.princeton.edu/people/kenneth-norman
+perdekamp:
+  - firstname: ["Jost Große"]
+    url: https://informatik.rub.de/en/aisoc/people/
+pink:
+  - firstname: ["Mathis"]
+    url: https://mathispink.com/
+ravichander:
+  - firstname: ["Abhilasha"]
+    url: https://lasharavichander.github.io/
+shafayat:
+  - firstname: ["Sheikh"]
+    url: https://sheikhshafayat.github.io/
+speicher:
+  - firstname: ["Till"]
+    url: https://www.mpi-sws.org/people/tspeicher/
+terzi:
+  - firstname: ["Evimaria"]
+    url: https://www.bu.edu/cds-faculty/profile/evimaria-terzi/
+toneva:
+  - firstname: ["Mariya"]
+    url: https://mtoneva.com/
+turek:
+  - firstname: ["Javier S.", "Javier"]
+    url: https://javierturek.com/
+upadhyay:
+  - firstname: ["Mihir"]
+    url: https://informatik.rub.de/en/aisoc/people/
+vo:
+  - firstname: ["Vy Ai", "Vy A."]
+    url: https://vyaivo.github.io/
+xiong:
+  - firstname: ["Neal"]
+    url: https://dblp.org/pid/x/NaixueXiong.html
+zafar:
+  - firstname: ["Muhammad Bilal"]
+    url: https://informatik.rub.de/zafar/
+zannettou:
+  - firstname: ["Savvas"]
+    url: https://zsavvas.github.io/
